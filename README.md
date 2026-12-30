@@ -76,6 +76,8 @@ You can check out [the Next.js GitHub repository][27] - your feedback and contri
 |      `LARK_APP_ID`       | `.env.local` | [Official document][33] |
 |    `LARK_APP_SECRET`     | `.env.local` | [Official document][33] |
 
+Server-side Sentry performance tracing samples 10% of transactions; error reporting is unchanged.
+
 ### Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform][13] from the creators of Next.js.
